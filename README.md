@@ -429,7 +429,7 @@ Customer-Shopping-Behavior-Analysis/
 │   └── data_preparation.ipynb
 │
 ├── sql/
-│   ├── customer_analysis.sql
+│   |
 │   └── SQL_Analysis_Results.md
 │
 ├── powerbi/
@@ -448,7 +448,6 @@ Customer-Shopping-Behavior-Analysis/
 | Deliverable | File |
 |---|---|
 | Python Data Preparation | `python/data_preparation.ipynb` |
-| SQL Analysis | `sql/customer_analysis.sql` |
 | SQL Results & Interpretation | `sql/SQL_Analysis_Results.md` |
 | Power BI Dashboard | `powerbi/Customer_Shopping_Behavior_Dashboard.pbix` |
 | Project Report | `report/Customer_Shopping_Behavior_Analysis.pdf` |
